@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Functions</title>
+</head>
+
+
+<body>
+     <h1 id="result"></h1>
+     <h1 id="result2"></h1>
+
+     <button onclick="addition(22, 8950)">Addition</button>
+     <h1 id="result3"></h1>
+
+     <script>
+        function codingal (){
+            document.getElementById("result").innerHTML = "Hello world, I'm learning coding"
+       
+        }
+        codingal()
+       
+       
+       
+        function multiplication (x, y){
+          var calculation = x* y
+            var text = "The calculation result is :"
+            document.getElementById("result2").innerHTML = text + calculation
+       
+       
+        }
+        multiplication(20, 450)
+
+
+        function addition (x, y){
+          var calculation = x+y
+            var text = "The calculation result is :"
+            document.getElementById("result3").innerHTML = text + calculation
+       
+       
+        }
+     </script>
+</body>
+</html>
